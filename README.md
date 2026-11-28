@@ -32,13 +32,46 @@ Compatibility with other Windows versions, file systems and network locations re
 
 ## Watch the workflow
 
-An image and a text file are encrypted as separate tasks. The image container is verified, then both files are restored using their matching keys and the password.
+### Encrypt ten different file types
 
-![JP DEFENSE desktop demonstration: encrypt two files, verify a container and restore both files](assets/workflow.gif)
+The example includes JPG, PNG, PDF, DOCX, TXT, XLSX, PPTX, MP4, MP3 and ZIP files. Each selected file becomes a separate task. The recording shows the source files, encryption, ten containers and their ten matching keys.
 
-[View a still image](assets/workflow-poster.png)
+![Encrypt ten files and inspect the resulting containers and key files](assets/encrypt-files.gif)
 
-Both restored files matched the originals by size and SHA-256. The recording uses synthetic test data; idle pauses and file-picker dialogs are omitted. It is not a performance benchmark.
+[Full-size GIF](assets/encrypt-files.gif) · [Still image](assets/encrypt-files-poster.png)
+
+### Restore the files
+
+Choose the containers, their matching keys, the password and an output folder. Here all ten restored files matched their originals by size and SHA-256. The recording also shows the restored folder, the restored image and the text document.
+
+![Restore ten files, inspect the output and view the restored image and text](assets/restore-files.gif)
+
+[Full-size GIF](assets/restore-files.gif) · [Still image](assets/restore-files-poster.png)
+
+### Encrypt a folder or a mixed queue
+
+A folder containing five files and three subfolders becomes one container with one key. After restoration, all five files matched their originals and the folder structure was preserved, including the empty subfolder.
+
+The second example adds two separate files and one folder to the same queue. Three tasks produce three containers and three keys.
+
+![Encrypt and restore a folder, then encrypt two files and one folder in a mixed queue](assets/folders-and-queue.gif)
+
+[Full-size GIF](assets/folders-and-queue.gif) · [Still image](assets/folders-and-queue-poster.png)
+
+### Optional integrity check
+
+**A separate Verify operation is optional.** Use it when you want an additional full integrity check of a container. It does not save restored documents. Testing restoration and comparing the restored files with their originals is a separate check.
+
+<details>
+<summary><strong>Watch the optional Verify operation</strong></summary>
+
+![Optional container integrity check, with the completion result held on screen](assets/verify-optional.gif)
+
+[Full-size GIF](assets/verify-optional.gif) · [Still image](assets/verify-optional-poster.png)
+
+</details>
+
+These recordings use synthetic test files in the actual 0.9 Beta application. Completion results remain visible for six or seven seconds. Captions, cropped views, held result frames and shortened pauses make the steps easier to read; the recordings are not performance benchmarks. The image example uses project artwork. The optional check comes from an earlier recording of the same application binary.
 
 ## How it works
 
@@ -76,15 +109,15 @@ When a release is available, extract the **entire portable ZIP** into a separate
 
 The original files remain in place. After writing the result, the program reads the saved data again to check its length and checksum. This readback is not a substitute for testing restoration yourself.
 
-### Verify
-
-Open **Verify**, choose the container and its matching key file, and enter the password. Verification reads the whole container and checks its integrity without saving restored documents. A cancelled check is incomplete.
-
 ### Decrypt
 
 Open **Decrypt**, select the container and matching key file, enter the password and choose an output folder. The program determines whether to restore a file or a folder. Existing output with the same name is not overwritten; choose another location if there is a conflict.
 
 The restored result is an ordinary unencrypted file or folder. Protect the output location accordingly.
+
+### Optional: Verify
+
+For an additional integrity check, open **Verify**, choose a container and its matching key, and enter the password. The program reads the whole container without saving restored documents. A cancelled check is incomplete. This separate operation is optional.
 
 ## Questions before you start
 
