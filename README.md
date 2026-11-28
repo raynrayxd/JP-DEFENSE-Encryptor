@@ -6,7 +6,7 @@
 
 **Windows x64** · **0.9 Beta** · **Closed source**
 
-[Releases](https://github.com/raynrayxd/JP-DEFENSE-Encryptor/releases) · [How it works](#how-it-works) · [Getting started](#getting-started) · [Technical details](#technical-details)
+[Releases](https://github.com/raynrayxd/JP-DEFENSE-Encryptor/releases) · [Watch the workflow](#watch-the-workflow) · [How it works](#how-it-works) · [Getting started](#getting-started) · [Technical details](#technical-details)
 
 Encrypt photos, documents, videos, archives and other ordinary readable files. JP DEFENSE works with their bytes, so it does not need to recognize a file format or convert its contents.
 
@@ -23,12 +23,22 @@ This page is being prepared for a future release. **No public download is availa
 | --- | --- |
 | Application | JP DEFENSE Encryptor 0.9 Beta |
 | Package | Portable application for Windows x64 |
-| Documented interface | Russian |
+| Candidate interface | English and Russian |
 | Evaluated environment | Windows 11 x64, local NTFS drive |
 | Source code | Not included in this repository |
 | Public release and final usage terms | In preparation |
 
 Compatibility with other Windows versions, file systems and network locations requires separate verification.
+
+## Watch the workflow
+
+An image and a text file are encrypted as separate tasks. The image container is verified, then both files are restored using their matching keys and the password.
+
+![JP DEFENSE desktop demonstration: encrypt two files, verify a container and restore both files](assets/workflow.gif)
+
+[View a still image](assets/workflow-poster.png)
+
+Both restored files matched the originals by size and SHA-256. The recording uses synthetic test data; idle pauses and file-picker dialogs are omitted. It is not a performance benchmark.
 
 ## How it works
 
@@ -59,7 +69,7 @@ When a release is available, extract the **entire portable ZIP** into a separate
 
 ### Encrypt
 
-1. Open **«Зашифровать»** and add files or folders through the picker or by dragging them into the program.
+1. Open **Encrypt** and add files or folders through the picker or by dragging them into the program.
 2. Check where the containers and key files will be saved.
 3. Enter a password of at least 12 characters, repeat it and start encryption.
 4. Wait for each task's final result. Save its container and matching key file.
@@ -68,11 +78,11 @@ The original files remain in place. After writing the result, the program reads 
 
 ### Verify
 
-Open **«Проверить»**, choose the container and its matching key file, and enter the password. Verification reads the whole container and checks its integrity without saving restored documents. A cancelled check is incomplete.
+Open **Verify**, choose the container and its matching key file, and enter the password. Verification reads the whole container and checks its integrity without saving restored documents. A cancelled check is incomplete.
 
 ### Decrypt
 
-Open **«Расшифровать»**, select the container and matching key file, enter the password and choose an output folder. The program determines whether to restore a file or a folder. Existing output with the same name is not overwritten; choose another location if there is a conflict.
+Open **Decrypt**, select the container and matching key file, enter the password and choose an output folder. The program determines whether to restore a file or a folder. Existing output with the same name is not overwritten; choose another location if there is a conflict.
 
 The restored result is an ordinary unencrypted file or folder. Protect the output location accordingly.
 
@@ -101,7 +111,7 @@ Wait for cancellation to finish and read the task result. The program may need t
 
 The key and container are saved in sequence. One may already exist when an error occurs, and a late error may concern an already saved result. Check the reported paths before removing anything.
 
-The **«После сбоя»** section checks recovery records and associated objects and offers actions for the results it finds. Recovery is not guaranteed and cannot retrieve a missing password or key file.
+The **After an interruption** section checks recovery records and associated objects and offers actions for the results it finds. Recovery is not guaranteed and cannot retrieve a missing password or key file.
 
 </details>
 
@@ -139,7 +149,7 @@ For reference, see the library's documentation on [password hashing](https://doc
 
 ## Help and problem reports
 
-The built-in help explains the operations. In **«Сообщить о проблеме»**, you can choose which details to include, review the report and save a local text file. The program does not send it automatically.
+The built-in help explains the operations. In **Report a problem**, you can choose which details to include, review the report and save a local text file. The program does not send it automatically.
 
 When reporting a problem, include the application version, Windows version, operation, exact error and steps to reproduce it with test files. Review any diagnostic text before sharing it. Keep passwords, key files and personal documents out of reports.
 
