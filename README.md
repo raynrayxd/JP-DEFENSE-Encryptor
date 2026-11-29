@@ -1,9 +1,5 @@
 # JP - DEFENSE Encryptor
 
-[![Download the ready-to-run Windows x64 portable ZIP](assets/download.svg)](https://github.com/raynrayxd/JP-DEFENSE-Encryptor/releases/download/v0.9.0-beta.1/JP-DEFENSE-Encryptor-0.9-Beta-Windows-x64-Portable.zip)
-
-Extract the entire ZIP and run `JP-DEFENSE.exe`.
-
 **Encrypt files and folders on your Windows computer.**
 
 ![JP - DEFENSE animated cover](assets/cover.gif)
