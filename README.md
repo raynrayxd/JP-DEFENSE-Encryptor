@@ -213,6 +213,6 @@ Contact: [jpdefense.contact@proton.me](mailto:jpdefense.contact@proton.me).
 
 <p align="center">
   <a href="https://github.com/raynrayxd/JP-DEFENSE-Encryptor/releases/download/v0.9.0-beta.1/JP-DEFENSE-Encryptor-0.9-Beta-Windows-x64-Portable.zip">
-    <img src="assets/download.svg?v=2" alt="Download JP - DEFENSE Encryptor for Windows x64 - Portable ZIP" width="640">
+    <img src="https://raw.githubusercontent.com/raynrayxd/JP-DEFENSE-Encryptor/f4d1c6f9a2f21e911d8530a323b7e8332bc594e6/assets/download.svg" alt="Download JP - DEFENSE Encryptor for Windows x64 - Portable ZIP" width="640">
   </a>
 </p>
