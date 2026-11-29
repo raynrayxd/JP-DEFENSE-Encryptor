@@ -1,8 +1,8 @@
-# JP — DEFENSE Encryptor
+# JP - DEFENSE Encryptor
 
 **Encrypt files and folders on your Windows computer.**
 
-![JP DEFENSE animated cover](assets/cover.gif)
+![JP - DEFENSE animated cover](assets/cover.gif)
 
 **Windows x64 · 0.9 Beta · Closed source**
 
@@ -13,13 +13,13 @@ Encrypt photos, documents, videos, archives and other ordinary files that the pr
 Encryption, verification and restoration run locally. They do not require an internet connection or an application account.
 
 > [!IMPORTANT]
-> This is experimental beta software. Start with test copies, check that you can restore them, and keep an independent, protected copy of important documents that you can open without JP DEFENSE. An independent professional cryptographic audit has not been conducted.
+> This is experimental beta software. Start with test copies, check that you can restore them, and keep an independent, protected copy of important documents that you can open without JP - DEFENSE. An independent professional cryptographic audit has not been conducted.
 
 ## About the application
 
 | Item | Current status |
 | --- | --- |
-| Program | JP DEFENSE Encryptor 0.9 Beta |
+| Program | JP - DEFENSE Encryptor 0.9 Beta |
 | Package | Portable version for Windows x64 |
 | Interface languages | English and Russian |
 | Test environment | Windows 11 x64, local fixed NTFS drive |
@@ -195,7 +195,7 @@ The application also needs memory for its interface, buffers and other operation
 
 Files are processed in chunks, so they do not need to be loaded into memory all at once. Verification and restoration check authenticity, the order and number of chunks, lengths, the final record, the SHA-256 checksum of the contents and the absence of extra data at the end. Folder structure is checked too. During restoration, a container may be read more than once.
 
-More about the library: [password hashing](https://doc.libsodium.org/password_hashing/default_phf) and [stream encryption](https://doc.libsodium.org/secret-key_cryptography/secretstream). These pages describe the library's cryptographic mechanisms; they are not an audit of JP DEFENSE.
+More about the library: [password hashing](https://doc.libsodium.org/password_hashing/default_phf) and [stream encryption](https://doc.libsodium.org/secret-key_cryptography/secretstream). These pages describe the library's cryptographic mechanisms; they are not an audit of JP - DEFENSE.
 
 </details>
 
@@ -209,4 +209,4 @@ Contact: [jpdefense.contact@proton.me](mailto:jpdefense.contact@proton.me).
 
 ---
 
-**JP DEFENSE Encryptor** · File and folder encryption for Windows · Experimental beta
+**JP - DEFENSE Encryptor** · File and folder encryption for Windows · Experimental beta
