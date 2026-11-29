@@ -15,18 +15,15 @@ Encryption, verification and restoration run locally. They do not require an int
 > [!IMPORTANT]
 > This is experimental beta software. Start with test copies, check that you can restore them, and keep an independent, protected copy of important documents that you can open without JP DEFENSE. An independent professional cryptographic audit has not been conducted.
 
-## Availability
-
-This page is being prepared for a future release. **The program is not yet publicly available for download.**
+## About the application
 
 | Item | Current status |
 | --- | --- |
 | Program | JP DEFENSE Encryptor 0.9 Beta |
 | Package | Portable version for Windows x64 |
-| Candidate interface | English and Russian |
+| Interface languages | English and Russian |
 | Test environment | Windows 11 x64, local fixed NTFS drive |
 | Source code | Not included in this repository |
-| Public release | In preparation |
 
 For file operations, use folders on a local fixed (non-removable) NTFS drive. Network folders and removable drives are not supported for direct processing. Compatibility with other Windows versions requires separate verification.
 
@@ -100,7 +97,7 @@ Keep key files separate from containers and make protected backups. Two folders 
 
 ## Getting started
 
-When the release becomes available, extract the **entire portable ZIP package** into a separate local folder and run `JP-DEFENSE.exe`. Keep the included DLLs, resources and license notices alongside the program. The library in the package requires Microsoft Visual C++ Redistributable v14 x64.
+Extract the **entire portable ZIP package** into a separate local folder and run `JP-DEFENSE.exe`. Keep the included DLLs, resources and license notices alongside the program. The library in the package requires Microsoft Visual C++ Redistributable v14 x64.
 
 ### Encrypt
 
