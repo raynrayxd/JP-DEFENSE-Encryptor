@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="76" viewBox="0 0 340 76" role="img" aria-labelledby="title description">
+  <title id="title">Download JP - DEFENSE Encryptor</title>
+  <desc id="description">Windows x64, 0.9 Beta, portable ZIP</desc>
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#6839b6"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.5" y="0.5" width="339" height="75" rx="14" fill="url(#purple)" stroke="#c5adff" stroke-opacity="0.7"/>
+  <g transform="translate(24 21)" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M14 0v21m-8-8 8 8 8-8"/>
+    <path d="M0 23v9h28v-9"/>
+  </g>
+  <g fill="#fff" font-family="Segoe UI,Arial,sans-serif">
+    <text x="76" y="34" font-size="25" font-weight="700">Download</text>
+    <text x="77" y="56" font-size="13">Windows x64 · 0.9 Beta · Portable ZIP</text>
+  </g>
+</svg>
