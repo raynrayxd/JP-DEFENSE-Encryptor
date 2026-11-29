@@ -55,9 +55,14 @@ Add the containers, select the key folder and the output folder, then enter the 
 
 In the folder example, all five files matched after restoration, and the folder structure was preserved, including an empty subfolder.
 
+<details>
+<summary><strong>Watch files and a folder being restored</strong></summary>
+
 ![Restoring files and a folder](assets/restore-files.gif)
 
 [Full-size GIF](assets/restore-files.gif) · [Still image](assets/restore-files-poster.png)
+
+</details>
 
 ### Additional integrity check
 
