@@ -163,7 +163,7 @@ Wait for cancellation to finish and read the job result. The program may need ti
 
 The key file and container are saved in sequence. By the time an error occurs, one of them may already exist, and a late error may concern a result that has already been saved. Check the indicated paths before deleting files.
 
-**After an interruption** checks recovery records and associated objects, then offers actions for the results it finds. Recovery is not guaranteed. This section cannot retrieve a lost password or key file.
+In **After an interruption**, you can check recovery records and associated objects. If the check completes without errors, the program shows which actions are available for eligible items. Recovery is not guaranteed. This section cannot retrieve a lost password or key file.
 
 </details>
 
@@ -204,6 +204,8 @@ More about the library: [password hashing](https://doc.libsodium.org/password_ha
 The built-in Help explains the operations. In **Report a problem**, you can choose information to include, preview it and save a local text file. The program does not send it automatically.
 
 When asking for help, provide the program and Windows versions, the operation, the exact error message and steps that reproduce the problem using test files. Review the diagnostic text before sharing it. Do not include passwords, key files or personal documents in reports.
+
+Contact: [jpdefense.contact@proton.me](mailto:jpdefense.contact@proton.me).
 
 ---
 
