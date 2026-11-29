@@ -1,4 +1,4 @@
-# JP DEFENSE Encryptor
+# JP — DEFENSE Encryptor
 
 **Encrypt files and folders on your Windows computer.**
 
