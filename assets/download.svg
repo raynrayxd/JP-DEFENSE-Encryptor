@@ -1,19 +1,51 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="340" height="76" viewBox="0 0 340 76" role="img" aria-labelledby="title description">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="176" viewBox="0 0 640 176" role="img" aria-labelledby="title description">
   <title id="title">Download JP - DEFENSE Encryptor</title>
   <desc id="description">Windows x64, 0.9 Beta, portable ZIP</desc>
   <defs>
-    <linearGradient id="purple" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#8b5cf6"/>
-      <stop offset="1" stop-color="#6839b6"/>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07060d"/>
+      <stop offset="0.55" stop-color="#100a1b"/>
+      <stop offset="1" stop-color="#08070e"/>
     </linearGradient>
+    <radialGradient id="haze" cx="0.48" cy="0.52" r="0.65">
+      <stop offset="0" stop-color="#6830ab" stop-opacity="0.25"/>
+      <stop offset="0.55" stop-color="#351d52" stop-opacity="0.1"/>
+      <stop offset="1" stop-color="#07060d" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#39284e"/>
+      <stop offset="0.5" stop-color="#8e68c1"/>
+      <stop offset="1" stop-color="#2b1e3b"/>
+    </linearGradient>
+    <linearGradient id="letters" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d4c9e5"/>
+    </linearGradient>
+    <linearGradient id="purple" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#c19aff"/>
+      <stop offset="0.5" stop-color="#9d63f1"/>
+      <stop offset="1" stop-color="#6330b3"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="3"/>
+    </filter>
+    <clipPath id="panel"><rect x="1" y="1" width="638" height="174" rx="18"/></clipPath>
   </defs>
-  <rect x="0.5" y="0.5" width="339" height="75" rx="14" fill="url(#purple)" stroke="#c5adff" stroke-opacity="0.7"/>
-  <g transform="translate(24 21)" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M14 0v21m-8-8 8 8 8-8"/>
-    <path d="M0 23v9h28v-9"/>
+  <g clip-path="url(#panel)">
+    <rect width="640" height="176" fill="url(#background)"/>
+    <rect width="640" height="176" fill="url(#haze)"/>
+    <path d="M495 0 422 176M585 0 512 176" stroke="#b786f7" stroke-opacity="0.035" stroke-width="34"/>
+    <path d="M31 29h38M571 147h38" stroke="url(#purple)" stroke-width="2" opacity="0.65"/>
   </g>
-  <g fill="#fff" font-family="Segoe UI,Arial,sans-serif">
-    <text x="76" y="34" font-size="25" font-weight="700">Download</text>
-    <text x="77" y="56" font-size="13">Windows x64 · 0.9 Beta · Portable ZIP</text>
+  <rect x="0.75" y="0.75" width="638.5" height="174.5" rx="18" fill="none" stroke="url(#edge)" stroke-width="1.5"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="64" y="88" font-size="52" font-weight="800" font-style="italic" letter-spacing="2" fill="#b78aef" opacity="0.22" filter="url(#soft-glow)">DOWNLOAD</text>
+    <text x="64" y="88" font-size="52" font-weight="800" font-style="italic" letter-spacing="2" fill="url(#letters)">DOWNLOAD</text>
+    <text x="67" y="126" font-size="22" fill="#b5a8c8">Windows x64 · Portable ZIP · 0.9 Beta</text>
   </g>
+  <g transform="translate(546 51)" fill="none" stroke="url(#letters)" stroke-width="3" stroke-linejoin="miter">
+    <path d="M22 0v43M8 29l14 14 14-14"/>
+    <path d="M0 46v18h44V46"/>
+  </g>
+  <path d="M67 145h56l-3 5H64Z" fill="url(#purple)"/>
 </svg>
