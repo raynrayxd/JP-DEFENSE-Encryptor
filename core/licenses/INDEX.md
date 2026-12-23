@@ -1,6 +1,6 @@
 # Third-party dependencies
 
-This list covers the complete Cargo.lock closure, including existing platform-specific and development dependencies. Only Windows 11 x64 GNU was tested. License expressions are Cargo package metadata, not a new license for JP-DEFENSE.
+This list covers the complete Cargo.lock closure, including platform-specific dependencies. Only Windows 11 x64 GNU was tested. License expressions are Cargo package metadata, not a new license for JP-DEFENSE.
 
 - [block-buffer 0.12.1](rust/block-buffer-0.12.1/): MIT OR Apache-2.0
 - [cfg-if 1.0.5](rust/cfg-if-1.0.5/): MIT OR Apache-2.0
