@@ -1,0 +1,9 @@
+[package]
+name = "jenc-core"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+sha2 = { version = "=0.11.1", features = ["zeroize"] }
+zeroize = "=1.8.2"
+subtle = "=2.6.1"

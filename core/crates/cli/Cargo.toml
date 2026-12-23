@@ -1,0 +1,11 @@
+[package]
+name = "jenc-cli"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[dependencies]
+jenc-core = { path = "../protocol-core" }
+jenc-crypto-native = { path = "../crypto-native" }
+jenc-file-native = { path = "../file-native" }
+zeroize = "=1.8.2"
+serde_json = "=1.0.145"

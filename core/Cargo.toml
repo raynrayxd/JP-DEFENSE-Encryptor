@@ -1,0 +1,6 @@
+[workspace]
+members = ["crates/protocol-core", "crates/crypto-native", "crates/safe-storage", "crates/file-native", "crates/cli"]
+resolver = "2"
+
+[profile.release]
+panic = "abort"

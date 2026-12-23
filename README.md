@@ -4,9 +4,9 @@
 
 ![JP - DEFENSE animated cover](assets/cover.gif)
 
-**Windows x64 · 0.9 Beta · Closed source**
+**Windows x64 · 0.9 Beta · Core source available**
 
-[Releases](https://github.com/raynrayxd/JP-DEFENSE-Encryptor/releases) · [See it in action](#see-it-in-action) · [How it works](#how-it-works) · [Getting started](#getting-started) · [Technical details](#technical-details)
+[Releases](https://github.com/raynrayxd/JP-DEFENSE-Encryptor/releases) · [See it in action](#see-it-in-action) · [How it works](#how-it-works) · [Getting started](#getting-started) · [Technical details](#technical-details) · [Core source](core/)
 
 Encrypt photos, documents, videos, archives and other ordinary files that the program can read. It does not need to recognize their format or convert their contents.
 
@@ -23,7 +23,9 @@ Encryption, verification and restoration run locally. They do not require an int
 | Package | Portable version for Windows x64 |
 | Interface languages | English and Russian |
 | Test environment | Windows 11 x64, local fixed NTFS drive |
-| Source code | Not included in this repository |
+| Source code | [Core libraries and CLI](core/); desktop interface source not included |
+
+The source in `core/` is published without a JP-DEFENSE project license. Third-party components retain their own licenses.
 
 For file operations, use folders on a local fixed (non-removable) NTFS drive. Network folders and removable drives are not supported for direct processing. Compatibility with other Windows versions requires separate verification.
 

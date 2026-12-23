@@ -1,0 +1,11 @@
+[package]
+name = "jenc-file-native"
+version = "0.1.0"
+edition = "2021"
+publish = false
+[dependencies]
+jenc-core = { path = "../protocol-core" }
+jenc-crypto-native = { path = "../crypto-native" }
+jenc-safe-storage = { path = "../safe-storage" }
+zeroize = "=1.8.2"
+sha2 = { version = "=0.11.1", features = ["zeroize"] }
